@@ -1,0 +1,4 @@
+https://security.posh.ai/
+2026-12-17T18:37:25.179673+00:00
+
+As part of Posh’s continued commitments to our security and compliance standards and being good stewards of the data and privacy of the organizations we serve, our completed SOC 3 and SOC 2 Type 2 reports have been updated for 2025 and are available for download.

@@ -1,0 +1,108 @@
+{
+  "name": "Security questionnaire software: vendors to banks, credit unions, lenders and insurers",
+  "constraints": {
+    "hq_countries": [
+      "united states",
+      "us",
+      "usa"
+    ],
+    "employees_min": 50,
+    "employees_max": 500,
+    "edge_margin": 0.1
+  },
+  "ownership_checked": {
+    "lumindigital.com": "Velera is an investor, not a parent that runs the company. Lumin's 2025-03-25 release calls Velera its \"early strategic investor\", which \"sold roughly $175 million of its stake\", and says Lumin remains \"independent\". https://lumindigital.com/news/lumin-digital-clients-invest-over-75m-in-a-vote-of-confidence/ (checked 2026-12-18)"
+  },
+  "segment": {
+    "buyers": {
+      "credit unions": "credit union",
+      "community banks": "bank",
+      "banks": "bank",
+      "mortgage lenders": "lender",
+      "lenders": "lender",
+      "insurers": "insurer",
+      "insurance carriers": "insurer",
+      "financial institutions": "financial institution"
+    },
+    "pages": [
+      "/",
+      "/about",
+      "/customers",
+      "/platform",
+      "/solutions"
+    ],
+    "relationship": "\\b(?:for|serv(?:e|es|ing)|helps?|helping|powers|powering|trusted by|built for|customers?|clients?|used by|enabl(?:e|es|ing)|work(?:s|ing)? with)\\b",
+    "not_buyers": "(?:food|blood|data|power|memory|piggy|river) banks"
+  },
+  "exclusions": {
+    "domains": [
+      "vanta.com",
+      "conveyor.com",
+      "loopio.com",
+      "whistic.com",
+      "ncontracts.com",
+      "safebase.io",
+      "drata.com",
+      "hypercomply.com",
+      "securitypal.ai",
+      "responsive.io"
+    ],
+    "sells_the_same_thing": "security questionnaire (?:automation|software|response)|automate (?:your )?security questionnaires|vendor risk management (?:platform|software|solution)|compliance automation platform|trust center platform|third[- ]party risk management (?:platform|software|solution)"
+  },
+  "signals": {
+    "job_post_fresh_days": 120,
+    "job_post_stale_days": 400
+  },
+  "contacts": {
+    "per_company": 2,
+    "title_ladder": [
+      "chief information security officer|information security officer|ciso|biso|head of security|vp,? (?:of )?security|director (?:of )?(?:information )?security|security and compliance",
+      "head of compliance|director (?:of )?compliance|compliance (?:program )?manager|grc|trust",
+      "chief operating officer|coo|head of operations|vp,? (?:of )?operations",
+      "sales engineer|solutions engineer|pre-?sales",
+      "chief technology officer|cto|co-?founder|chief executive officer|ceo"
+    ],
+    "search_titles": [
+      "CISO",
+      "Chief Information Security Officer",
+      "Head of Security",
+      "Director of Security",
+      "Information Security",
+      "Head of Compliance",
+      "Compliance Manager",
+      "GRC",
+      "Chief Operating Officer",
+      "Solutions Engineer",
+      "CTO",
+      "Co-founder"
+    ],
+    "never": "intern|assistant|recruit|talent|student|advisor|board member|investor",
+    "accept_risky_score_from": 101
+  },
+  "freshness_days": {
+    "size": 90,
+    "soc2": 30,
+    "segment": 30,
+    "job_post": 7,
+    "email_verification": 7,
+    "inbox_test": 3,
+    "contacts": 30
+  },
+  "discovery_queries": [
+    "US software company that sells a digital banking platform to credit unions and community banks",
+    "US software company that sells loan origination or lending software to banks and lenders",
+    "US software company that sells fraud, AML or compliance software to banks and fintechs",
+    "US insurtech software vendor selling underwriting or claims software to insurance carriers",
+    "US fintech infrastructure company selling to banks, SOC 2 Type II"
+  ],
+  "message": {
+    "max_words": 150,
+    "max_subject_chars": 60,
+    "banned": "guarantee|\\d+\\s?%|\\bROI\\b|case stud|customers like|\\$\\s?\\d|#1|best-in-class|world-class",
+    "fact_job": "{I'm writing because|I'm getting in touch because|I noticed that} {{company}}'s {{job_title}} post {lists|names|includes} \"{{phrase}}\" {as part of the role|in the role's work|among its duties}.",
+    "fact_segment": "{I'm writing because|I'm getting in touch because|I noticed that} {{company}} {sells to|works with|serves} {{buyer}}, {and they review their vendors before signing|and vendor reviews come with those deals}."
+  },
+  "experiment": {
+    "min_companies_per_arm": 40
+  }
+}

@@ -1,0 +1,14 @@
+Subject: Re: {{first_subject}}
+
+{Hi|Hello} {{first_name}},
+
+Here's how you'd score the test. Pick one finished {{customer_type}} questionnaire, and take the customer's name out if you like.
+
+Once our draft is back, {put it next to|set it beside} your approved answers and count three things: the ones you'd use as they are, the ones you'd edit, and the ones that still need an expert.
+
+If most need rewriting, you'll know it isn't for you.
+
+{Do you have 20 minutes next week to pick one?|Could we take 20 minutes next week to pick one?} If someone else at {{company}} handles these, who should I ask?
+
+{{sender_name}}
+{{sender_company}}, {{postal_address}}

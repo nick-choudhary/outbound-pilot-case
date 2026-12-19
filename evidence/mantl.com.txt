@@ -1,0 +1,4 @@
+https://www.mantl.com/
+2026-12-17T18:37:57.771671+00:00
+
+MANTL complies with industry-standard controls such as SOC I, SOC II (Type 2), and PCI DSS.

@@ -1,0 +1,17 @@
+Subject: {{company}}'s {{customer_type}} {questionnaires|security questionnaires}
+
+{Hi|Hello} {{first_name}},
+
+{We draft|Our software drafts} answers to security questionnaires from your own policies, SOC 2 report and past responses, so your team {can review instead of writing each one|reviews answers instead of writing them}.
+
+{{fact_line}}
+
+{You can test it free on|You can try it free on|Test it at no cost on} a questionnaire you've already finished. Hold back your approved answers, let us draft it, then {compare the two|put the two side by side} and see how much writing it would have saved.
+
+Every answer shows its source. Questions that need one of your experts are flagged, and nothing goes out without your team's approval.
+
+{Want me to send|Should I send|Can I send} what we'd need from you for the test?
+
+{{sender_name}}
+{{sender_company}}, {{postal_address}}
+{If this isn't for you, tell me and I won't write again.|Not relevant? Tell me and I won't write again.}

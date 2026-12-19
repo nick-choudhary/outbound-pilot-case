@@ -1,0 +1,80 @@
+company,domain,found_via,us_50_500,ats,ats_slug,urls
+interface.ai,interface.ai,job search,yes,,,
+Nova Credit,novacredit.com,job search,yes,greenhouse,novacredit,https://www.novacredit.com/privacy
+Versana,versana.io,job search,yes,lever,Versana,
+Finix,finix.com,job search,yes,lever,finix,https://finix.com/industry/healthcare-providers
+Salient,trysalient.com,job search,yes,ashby,salient,
+Pontera,pontera.com,job search,yes,greenhouse,pontera,
+Endex,endex.ai,job search,no,ashby,endex,
+Lumin Digital,lumindigital.com,job search,yes,ashby,lumin-digital,https://trust.lumindigital.com/certifications/soc2type_2
+Prelim,prelim.com,job search,yes,ashby,prelim,https://trust.prelim.com/
+Oscilar,oscilar.com,job search,yes,ashby,oscilar,
+January,january.com,job search,yes,ashby,january,
+april,getapril.com,job search,yes,ashby,april,
+Vega,vegafinance.com,job search,no,ashby,vega,
+Addepar,addepar.com,job search,no,greenhouse,addepar1,
+Array,array.com,own list,yes,greenhouse,array,
+Federato,federato.ai,own list,yes,greenhouse,federato,https://www.federato.ai/security-standards
+Zeta,zeta.tech,job search,,lever,zeta,
+TrueML,trueml.com,job search,no,lever,trueml,
+Opto Investments,optoinvest.com,job search,yes,greenhouse,optoinvest,
+Alloy,alloy.com,own list,yes,greenhouse,alloy,
+Sardine,sardine.ai,own list,yes,ashby,sardine,
+Casca,cascading.ai,own list,yes,ashby,casca,
+Posh AI,posh.ai,own list,yes,ashby,posh,https://security.posh.ai/
+Middesk,middesk.com,own list,yes,ashby,middesk,
+Unit21,unit21.ai,own list,yes,,,
+Hummingbird,hummingbird.co,own list,yes,,,
+Narmi,narmi.com,own list,yes,,,
+Ocrolus,ocrolus.com,own list,,,,
+Glia,glia.com,own list,yes,,,
+Eltropy,eltropy.com,own list,yes,,,
+Amount,amount.com,own list,yes,,,
+Baker Hill,bakerhill.com,own list,yes,,,
+Finzly,finzly.com,own list,yes,,,
+ModernFi,modernfi.com,own list,yes,,,
+Treasury Prime,treasuryprime.com,own list,yes,,,
+Zest AI,zest.ai,own list,yes,greenhouse,zestai,
+Kasisto,kasisto.com,own list,no,,,
+Agent IQ,agentiq.com,page search,no,,,https://agentiq.com/news/news_02032021.html
+Clutch,withclutch.com,own list,yes,,,
+LoanPro,loanpro.io,own list,yes,,,
+Canopy Servicing,canopyservicing.com,own list,no,,,
+Peach,peachfinance.com,own list,no,,,
+Hi Marley,himarley.com,own list,yes,,,
+Sixfold,sixfold.ai,own list,yes,,,
+Indico Data,indicodata.ai,own list,yes,,,
+Snapsheet,snapsheetclaims.com,own list,no,,,
+Socotra,socotra.com,own list,yes,,,
+Ushur,ushur.com,own list,yes,,,
+Savana,savanainc.com,own list,yes,,,
+Nymbus,nymbus.com,own list,yes,,,
+Bankjoy,bankjoy.com,page search,yes,,,https://bankjoy.com/security
+Teslar Software,teslarsoftware.com,page search,yes,,,https://teslarsoftware.com/platform/security
+Finli,finli.com,page search,no,,,https://finli.com/security
+Insuresoft,insuresoft.com,page search,yes,,,https://www.insuresoft.com/discover/news/press-release/insuresofts-core-platform-successfully-completes-soc-2-type-ii-examination/
+DefenseStorm,defensestorm.com,page search,yes,,,
+Apiture,apiture.com,Apollo lookup,yes,,,
+MANTL,mantl.com,Apollo lookup,yes,,,
+Synctera,synctera.com,Apollo lookup,yes,,,
+Tyfone,tyfone.com,Apollo lookup,yes,,,
+equipifi,equipifi.com,Apollo lookup,yes,,,
+LoanStreet,loan-street.com,Apollo lookup,yes,,,
+VSoft,vsoftcorp.com,Apollo lookup,yes,,,
+Biz2X,biz2x.com,Apollo lookup,yes,,,
+Blossom,blossom.com,Apollo lookup,,,,
+Personetics,personetics.com,Apollo lookup,,,,
+BioCatch,biocatch.com,Apollo lookup,,,,
+Jiffiti,jiffiti.com,page search,no,,,
+LendingStandard,lendingstandard.com,page search,no,,,
+DigiFi,digifi.io,page search,no,,,
+Vergent LMS,vergentlms.com,page search,yes,,,https://www.vergentlms.com/security/
+Intrepid Finance,intrepidfinance.io,page search,,,,https://intrepidfinance.io
+Octus,octus.com,page search,no,,,https://octus.com/company/news/every-octus-product-now-holds-soc-2-type-ii-yes-the-ai-too/
+RiskExec,riskexec.com,page search,no,,,
+Lendflow,lendflow.com,own list,yes,,,
+Modern Treasury,moderntreasury.com,own list,yes,,,
+Kinective,kinective.io,own list,no,,,
+Vertice AI,verticeai.com,own list,,,,
+Ncontracts,ncontracts.com,exclusion control,,,,
+Whistic,whistic.com,exclusion control,,,,

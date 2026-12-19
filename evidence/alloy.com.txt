@@ -1,0 +1,4 @@
+https://www.alloy.com/security
+2026-12-17T18:37:25.865118+00:00
+
+Our company is SOC 2 Type 2 certified, which means that an independent auditor has evaluated our product, infrastructure, and policies, and certifies that we meet or exceed specific levels of controls and processes for the security of user data.

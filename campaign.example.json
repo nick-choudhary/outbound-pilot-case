@@ -1,0 +1,11 @@
+{
+  "client": "[client name]",
+  "sender_name": "[sender name]",
+  "sender_company": "[client company]",
+  "postal_address": "[postal address]",
+  "sending_domains": [],
+  "suppression_file": "",
+  "approval": {"approved_by": "", "approved_on": "", "templates_sha256": ""},
+  "inbox_test": {"date": "", "gmail_inbox": false, "microsoft_inbox": false},
+  "capacity": {"mailboxes": 10, "sends_per_mailbox_per_day": 25, "sending_days": 10}
+}

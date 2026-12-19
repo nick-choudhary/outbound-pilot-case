@@ -1,0 +1,4 @@
+https://security.pontera.com/
+2026-12-17T18:37:16.144508+00:00
+
+Pontera has attained SOC 2 Type 2 compliance.

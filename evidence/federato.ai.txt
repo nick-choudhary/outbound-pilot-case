@@ -1,0 +1,4 @@
+https://www.federato.ai/security-standards
+2026-12-17T18:37:20.331104+00:00
+
+11.1 For no additional fees once annually upon Customer request Federato will provide Customer with reasonable assurances of its environments by providing SOC 2 Type II auditing reports.
